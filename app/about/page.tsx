@@ -101,10 +101,6 @@ export default function AboutPage() {
               کارکنان و گزارش مالی توی یک پنل ساده کنار هم باشن و مدیر سالن وقتش
               رو صرف کاری کنه که بلده: کار با مشتری.
             </p>
-            <p className="mt-3 text-xs text-[#5a7266]">
-              این متن پیش‌نویس معرفی محصول است و تاریخچه رسمی شرکت محسوب
-              نمی‌شود.
-            </p>
           </div>
           <div className="overflow-hidden rounded-2xl border border-primary-home/15 bg-white p-4 shadow-sm sm:p-5">
             <div className="rounded-xl bg-[#003527] px-3 py-2 text-xs font-medium text-white/90">
@@ -130,17 +126,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <section className="mb-14 rounded-2xl border border-primary-home/10 bg-[#eef4f0] px-5 py-8 text-center sm:px-8">
-          <h2 className="mb-3 text-xl font-extrabold text-primary-home">مأموریت</h2>
-          <p className="mx-auto max-w-2xl text-base leading-relaxed text-[#3d5a4c] sm:text-lg">
-            مدیریت سالن رو برای هر سالونی، کوچیک یا بزرگ، ساده و در دسترس کنیم.
-          </p>
-        </section>
-
         <section className="mb-14">
-          <h2 className="mb-6 text-center text-xl font-extrabold text-primary-home sm:text-2xl">
-            ارزش‌های ما
-          </h2>
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {values.map(({ icon: Icon, title, text }) => (
               <div

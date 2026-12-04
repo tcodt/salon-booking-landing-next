@@ -56,11 +56,6 @@ export default function TermsPage() {
             قوانین و مقررات
           </h1>
           <p className="text-sm text-[#5a7266]">آخرین به‌روزرسانی: {LAST_UPDATED}</p>
-          <p className="mt-4 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm leading-relaxed text-amber-950">
-            این صفحه پیش‌نویس محصولی است، نه تأییدیه حقوقی نهایی. متن باید با
-            رفتار واقعی سامانه و الزامات حقوقی قابل اجرا هماهنگ شود و پیش از
-            اتکای حقوقی توسط مشاور حقوقی بررسی شود.
-          </p>
         </header>
 
         <div className="grid gap-10 lg:grid-cols-[220px_minmax(0,1fr)]">

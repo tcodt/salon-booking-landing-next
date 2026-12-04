@@ -76,13 +76,12 @@ export default function PricingClient({
 
   return (
     <main className="mx-auto max-w-7xl px-4 pb-16 pt-28 sm:px-6 md:px-12">
-      <div className="mb-12 text-center">
-        <h1 className="mb-4 text-3xl font-extrabold text-primary-home sm:text-4xl md:text-5xl">
-          قیمت نرم‌افزار مدیریت سالن زیبایی؛ پلن مناسب سالن خود را انتخاب کنید
+      <div className="mx-auto mb-10 max-w-4xl text-center sm:mb-12">
+        <h1 className="mx-auto mb-3 max-w-3xl text-3xl font-extrabold leading-[1.4] tracking-tight text-primary-home sm:mb-4 sm:text-4xl sm:leading-[1.35] md:text-[2.65rem]">
+          پلن‌های نارژین برای مدیریت سالن زیبایی
         </h1>
-        <p className="mx-auto max-w-2xl text-base leading-relaxed text-[#3d5a4c] sm:text-lg">
-          امکانات هر پلن را کنار هم ببینید، با دورهٔ آزمایشی شروع کنید و هر زمان
-          نیاز داشتید پلن را ارتقا دهید.
+        <p className="mx-auto max-w-2xl text-sm leading-7 text-[#3d5a4c] sm:text-base sm:leading-8">
+          امکانات و هزینه‌ها را مقایسه کنید و متناسب با نیاز سالن‌تان، انتخاب آگاهانه‌تری داشته باشید.
         </p>
       </div>
 
